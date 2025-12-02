@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+env/
+venv/
+.venv/
+*.png
+*.jpg
+*.webp
+!data/el_martillo/page_01.png

@@ -1,0 +1,6 @@
+anthropic
+pandas
+matplotlib
+python-dotenv
+pillow
+ipykernel
